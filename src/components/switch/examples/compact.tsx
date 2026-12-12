@@ -1,11 +1,11 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Switch } from "../switch";
 
 export default function SwitchCompact() {
 	return (
-		<div className="flex items-center gap-2">
+		<Field orientation="horizontal" className="w-auto">
 			<Switch id="compact-rows" size="sm" defaultChecked />
-			<Label htmlFor="compact-rows">Compact table rows</Label>
-		</div>
+			<FieldLabel htmlFor="compact-rows">Compact table rows</FieldLabel>
+		</Field>
 	);
 }

@@ -1,23 +1,29 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../select";
+
+const statuses = [
+	{ value: "pending", label: "Pending pickup" },
+	{ value: "in-transit", label: "In transit" },
+	{ value: "delivered", label: "Delivered" },
+	{ value: "returned", label: "Returned", disabled: true },
+];
 
 export default function SelectStatus() {
 	return (
-		<div className="flex max-w-sm flex-col gap-2">
-			<Label htmlFor="shipment-status">Shipment status</Label>
-			<Select defaultValue="in-transit">
+		<Field className="max-w-sm">
+			<FieldLabel htmlFor="shipment-status">Shipment status</FieldLabel>
+			<Select items={statuses} defaultValue="in-transit">
 				<SelectTrigger id="shipment-status" className="w-full">
 					<SelectValue />
 				</SelectTrigger>
 				<SelectContent>
-					<SelectItem value="pending">Pending pickup</SelectItem>
-					<SelectItem value="in-transit">In transit</SelectItem>
-					<SelectItem value="delivered">Delivered</SelectItem>
-					<SelectItem value="returned" disabled>
-						Returned
-					</SelectItem>
+					{statuses.map((status) => (
+						<SelectItem key={status.value} value={status.value} disabled={status.disabled}>
+							{status.label}
+						</SelectItem>
+					))}
 				</SelectContent>
 			</Select>
-		</div>
+		</Field>
 	);
 }

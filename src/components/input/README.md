@@ -10,7 +10,7 @@ import { Input } from "@major/design-system";
 
 ## Basic
 
-A field with its label and a placeholder.
+A field with its label and a placeholder, laid out by `Field`.
 
 <Example src="basic" layout="column" />
 
@@ -22,7 +22,7 @@ A field with its label and a placeholder.
 
 ## Invalid
 
-Mark the field with `aria-invalid` and show the message below it.
+Mark the input with `aria-invalid`, its `Field` with `data-invalid`, and show the message in `FieldError`.
 
 <Example src="invalid" layout="column" />
 
@@ -34,8 +34,8 @@ A value the user can't change, with help text explaining why.
 
 ## Do and don't
 
-- Do pair every input with a `Label` through `htmlFor` and `id`.
-- Do mark a failed field with `aria-invalid`, and put the error message below it, linked with `aria-describedby`.
+- Do pair every input with a `FieldLabel` through `htmlFor` and `id`, inside a `Field`.
+- Do mark a failed field with `aria-invalid`, and put the error message in a `FieldError` below it, linked with `aria-describedby`.
 - Do use `placeholder` for an example value, such as "Acme Logistics".
 - Don't use the placeholder as the label. It disappears once the user types.
 - Don't set a fixed width. The input fills its container, so size the container instead.

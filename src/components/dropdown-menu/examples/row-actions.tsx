@@ -20,14 +20,12 @@ export default function DropdownMenuRowActions() {
 				<span className="text-muted-foreground">$4,280.00 · due Dec 18</span>
 			</div>
 			<DropdownMenu>
-				<DropdownMenuTrigger asChild>
-					<Button variant="ghost" size="icon-sm" aria-label="Invoice actions">
-						<EllipsisIcon />
-					</Button>
+				<DropdownMenuTrigger render={<Button variant="ghost" size="icon-sm" aria-label="Invoice actions" />}>
+					<EllipsisIcon />
 				</DropdownMenuTrigger>
 				<DropdownMenuContent align="end" className="w-52">
-					<DropdownMenuLabel>Invoice INV-1042</DropdownMenuLabel>
 					<DropdownMenuGroup>
+						<DropdownMenuLabel>Invoice INV-1042</DropdownMenuLabel>
 						<DropdownMenuItem>
 							<PencilIcon /> Edit <DropdownMenuShortcut>⌘E</DropdownMenuShortcut>
 						</DropdownMenuItem>

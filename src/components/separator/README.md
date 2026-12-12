@@ -18,7 +18,7 @@ A thin line that divides content into groups, across or down.
 - `orientation="horizontal"` (default): between stacked sections. It fills the parent's width.
 - `orientation="vertical"`: between items in a row. It fills the parent's height, so give the row a height, for example `flex h-5 items-center`.
 
-The line is decorative by default and hidden from screen readers. Set `decorative={false}` only when the split carries meaning that assistive tech should announce.
+Screen readers announce it as a separator. Add `aria-hidden` when the line is only visual and the groups are already clear from headings or lists.
 
 ## Do and don't
 

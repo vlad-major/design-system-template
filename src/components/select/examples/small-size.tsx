@@ -1,20 +1,24 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../select";
+
+const pageSizes = ["25", "50", "100"];
 
 export default function SelectSmallSize() {
 	return (
-		<>
-			<Label htmlFor="rows-per-page">Rows per page</Label>
+		<Field orientation="horizontal" className="w-auto">
+			<FieldLabel htmlFor="rows-per-page">Rows per page</FieldLabel>
 			<Select defaultValue="25">
 				<SelectTrigger id="rows-per-page" size="sm">
 					<SelectValue />
 				</SelectTrigger>
 				<SelectContent>
-					<SelectItem value="25">25</SelectItem>
-					<SelectItem value="50">50</SelectItem>
-					<SelectItem value="100">100</SelectItem>
+					{pageSizes.map((size) => (
+						<SelectItem key={size} value={size}>
+							{size}
+						</SelectItem>
+					))}
 				</SelectContent>
 			</Select>
-		</>
+		</Field>
 	);
 }

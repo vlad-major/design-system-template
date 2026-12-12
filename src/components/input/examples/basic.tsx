@@ -1,11 +1,11 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Input } from "../input";
 
 export default function InputBasic() {
 	return (
-		<div className="flex max-w-sm flex-col gap-2">
-			<Label htmlFor="customer-name">Customer name</Label>
+		<Field className="max-w-sm">
+			<FieldLabel htmlFor="customer-name">Customer name</FieldLabel>
 			<Input id="customer-name" placeholder="Acme Logistics" />
-		</div>
+		</Field>
 	);
 }

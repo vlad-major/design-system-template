@@ -2,7 +2,7 @@
 group: Layout
 ---
 
-A bordered surface that groups one record or one topic, with an optional header, body and footer actions.
+A raised surface that groups one record or one topic, with an optional header, body and footer actions.
 
 ## When to use
 
@@ -20,7 +20,7 @@ A card for one invoice, with a status badge and footer actions.
 
 ## Metric card
 
-A card for a single number on a dashboard.
+A card for a single number on a dashboard. `size="sm"` tightens its padding for dense grids.
 
 <Example src="metric" layout="full" />
 

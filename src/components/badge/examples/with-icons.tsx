@@ -6,15 +6,15 @@ export default function BadgeWithIcons() {
 	return (
 		<>
 			<Badge variant="secondary">
-				<CircleCheck />
+				<CircleCheck data-icon="inline-start" />
 				Delivered
 			</Badge>
 			<Badge variant="outline">
-				<Clock />
+				<Clock data-icon="inline-start" />
 				Awaiting pickup
 			</Badge>
 			<Badge variant="destructive">
-				<TriangleAlert />
+				<TriangleAlert data-icon="inline-start" />
 				Customs hold
 			</Badge>
 		</>

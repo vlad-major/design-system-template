@@ -11,7 +11,7 @@ import { Button } from "@major/design-system";
 ## When to use
 
 - To trigger an action on the current page or submit a form.
-- For navigation that looks like an action, render a link inside it with `asChild`.
+- For navigation that looks like an action, render a link through it: `render={<a href="/invoices" />}` with `nativeButton={false}`.
 - Use `size="icon"` for toolbar and row actions where an icon alone is clear.
 
 ## Variants
@@ -30,7 +30,7 @@ import { Button } from "@major/design-system";
 
 <Example src="sizes" />
 
-Each size has an `icon-*` twin for icon-only buttons.
+Each size has an `icon-*` twin for icon-only buttons. An icon next to a label takes `data-icon="inline-start"` or `"inline-end"`, which tightens the padding on its side.
 
 <Example src="icon-buttons" />
 

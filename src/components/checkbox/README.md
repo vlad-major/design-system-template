@@ -18,19 +18,19 @@ import { Checkbox } from "@major/design-system";
 
 ## Options
 
-A label, with optional help text below it.
+Each checkbox sits in a horizontal `Field` with its `FieldLabel`. Help text goes in `FieldDescription`, inside `FieldContent` with the label.
 
 <Example src="options" layout="column" />
 
 ## States
 
-Invalid and disabled checkboxes.
+Invalid and disabled checkboxes. Mark the `Field` too (`data-invalid`, `data-disabled`) so the label follows the control.
 
 <Example src="states" layout="column" />
 
 ## Do and don't
 
-- Do put the checkbox before its `Label` and connect them with `htmlFor` and `id`.
+- Do put the checkbox before its `FieldLabel` and connect them with `htmlFor` and `id`.
 - Do word the label so that checking it means "yes": "Notify me when a shipment is delayed".
-- Do add `aria-invalid` when a required box is left unchecked.
+- Do add `aria-invalid` to the checkbox and `data-invalid` to its `Field` when a required box is left unchecked.
 - Don't use a single checkbox to choose between two unrelated options. Use RadioGroup.

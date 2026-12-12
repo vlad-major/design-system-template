@@ -12,4 +12,6 @@ Every app on it imports its UI from `@major/design-system`:
 import { Button, Card, Input } from "@major/design-system";
 ```
 
+The components are shadcn's Base UI versions. To render one as another element, such as a button that is a link, pass that element in `render`: `<Button render={<a href="/invoices" />} nativeButton={false}>Invoices</Button>`.
+
 The package holds the components, the tokens and these docs. Read the guidelines before designing a screen, and a component's README and examples before using it.

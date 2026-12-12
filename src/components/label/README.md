@@ -22,14 +22,14 @@ The label sits above the field.
 
 ## With a checkbox
 
-The label sits to the right of the checkbox and dims when it is disabled.
+The label sits to the right of the checkbox. Clicking it toggles the checkbox.
 
 <Example src="checkbox" layout="column" />
 
 ## Do and don't
 
 - Do connect it to its control with `htmlFor` matching the control's `id`. Clicking the label then focuses or toggles the control.
-- Do place a checkbox or switch before its label in the markup. The label then dims when that control is disabled.
+- Do use `Field` and `FieldLabel` for a field with help text, an error or a disabled state. They lay these out and dim the label with its control.
 - Do keep the text short and specific: "Billing email", "Shipping speed".
 - Don't end labels with a colon.
-- Don't put help text inside the label. Put it in a `text-muted-foreground` paragraph below.
+- Don't put help text inside the label. Put it in a `FieldDescription` below.

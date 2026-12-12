@@ -13,9 +13,7 @@ const details = [
 export default function SheetShipmentDetails() {
 	return (
 		<Sheet>
-			<SheetTrigger asChild>
-				<Button variant="outline">View shipment</Button>
-			</SheetTrigger>
+			<SheetTrigger render={<Button variant="outline" />}>View shipment</SheetTrigger>
 			<SheetContent>
 				<SheetHeader>
 					<SheetTitle>Shipment SHP-20418</SheetTitle>
@@ -31,9 +29,7 @@ export default function SheetShipmentDetails() {
 				</dl>
 				<SheetFooter>
 					<Button>Track shipment</Button>
-					<SheetClose asChild>
-						<Button variant="outline">Close</Button>
-					</SheetClose>
+					<SheetClose render={<Button variant="outline" />}>Close</SheetClose>
 				</SheetFooter>
 			</SheetContent>
 		</Sheet>

@@ -1,17 +1,17 @@
-import { Label } from "../../label/label";
+import { Field, FieldGroup, FieldLabel } from "../../field/field";
 import { Checkbox } from "../checkbox";
 
 export default function CheckboxStates() {
 	return (
-		<>
-			<div className="flex items-center gap-2">
+		<FieldGroup className="max-w-sm">
+			<Field orientation="horizontal" data-invalid>
 				<Checkbox id="confirm-refund" aria-invalid />
-				<Label htmlFor="confirm-refund">I confirm the refund amount is correct</Label>
-			</div>
-			<div className="flex items-center gap-2">
+				<FieldLabel htmlFor="confirm-refund">I confirm the refund amount is correct</FieldLabel>
+			</Field>
+			<Field orientation="horizontal" data-disabled>
 				<Checkbox id="sync-crm" defaultChecked disabled />
-				<Label htmlFor="sync-crm">Sync customer to CRM</Label>
-			</div>
-		</>
+				<FieldLabel htmlFor="sync-crm">Sync customer to CRM</FieldLabel>
+			</Field>
+		</FieldGroup>
 	);
 }

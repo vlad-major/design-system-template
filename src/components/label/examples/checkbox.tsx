@@ -9,7 +9,7 @@ export default function LabelCheckbox() {
 				<Label htmlFor="email-receipt">Email a receipt to the customer</Label>
 			</div>
 			<div className="flex items-center gap-2">
-				<Checkbox id="auto-close" disabled />
+				<Checkbox id="auto-close" />
 				<Label htmlFor="auto-close">Close the ticket when the customer replies</Label>
 			</div>
 		</>

@@ -30,7 +30,7 @@ A failed field and a disabled one.
 
 ## Do and don't
 
-- Do pair it with a `Label` through `htmlFor` and `id`.
-- Do add a short hint below the field when the text goes somewhere the user should know about, such as an email to the customer.
-- Do mark a failed field with `aria-invalid` and show the error message below it.
+- Do pair it with a `FieldLabel` through `htmlFor` and `id`, inside a `Field`.
+- Do add a short `FieldDescription` below the field when the text goes somewhere the user should know about, such as an email to the customer.
+- Do mark a failed field with `aria-invalid` and show the error message in a `FieldError` below it.
 - Don't use it for structured values such as addresses or amounts. Split those into separate inputs.

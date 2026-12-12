@@ -1,11 +1,11 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Switch } from "../switch";
 
 export default function SwitchDisabled() {
 	return (
-		<div className="flex items-center gap-2">
+		<Field orientation="horizontal" className="w-auto" data-disabled>
 			<Switch id="sso-only" disabled />
-			<Label htmlFor="sso-only">Require single sign-on</Label>
-		</div>
+			<FieldLabel htmlFor="sso-only">Require single sign-on</FieldLabel>
+		</Field>
 	);
 }

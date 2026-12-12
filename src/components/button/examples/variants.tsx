@@ -8,7 +8,9 @@ export default function ButtonVariants() {
 			<Button variant="outline">Export CSV</Button>
 			<Button variant="ghost">Cancel</Button>
 			<Button variant="destructive">Delete customer</Button>
-			<Button variant="link">View shipment</Button>
+			<Button variant="link" render={<a href="#component-button" />} nativeButton={false}>
+				View shipment
+			</Button>
 		</>
 	);
 }

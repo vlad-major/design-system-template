@@ -3,13 +3,14 @@
  */
 export * from "./provider";
 export * from "./components/alert/alert";
-export * from "./components/avatar/avatar";
 export * from "./components/badge/badge";
 export * from "./components/button/button";
 export * from "./components/card/card";
+export * from "./components/chart/chart";
 export * from "./components/checkbox/checkbox";
 export * from "./components/dialog/dialog";
 export * from "./components/dropdown-menu/dropdown-menu";
+export * from "./components/field/field";
 export * from "./components/input/input";
 export * from "./components/label/label";
 export * from "./components/popover/popover";

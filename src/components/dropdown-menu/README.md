@@ -13,13 +13,13 @@ import {
 } from "@major/design-system";
 
 <DropdownMenu>
-  <DropdownMenuTrigger asChild>
-    <Button variant="ghost" size="icon-sm" aria-label="Invoice actions"><EllipsisIcon /></Button>
+  <DropdownMenuTrigger render={<Button variant="ghost" size="icon-sm" aria-label="Invoice actions" />}>
+    <EllipsisIcon />
   </DropdownMenuTrigger>
   <DropdownMenuContent align="end">
-    <DropdownMenuItem onSelect={editInvoice}>Edit</DropdownMenuItem>
+    <DropdownMenuItem onClick={editInvoice}>Edit</DropdownMenuItem>
     <DropdownMenuSeparator />
-    <DropdownMenuItem variant="destructive" onSelect={voidInvoice}>Void invoice</DropdownMenuItem>
+    <DropdownMenuItem variant="destructive" onClick={voidInvoice}>Void invoice</DropdownMenuItem>
   </DropdownMenuContent>
 </DropdownMenu>
 ```
@@ -44,9 +44,9 @@ A record with a "…" menu, grouped items, shortcuts and a destructive item last
 
 ## Do and don't
 
-- Group related items with `DropdownMenuGroup` and divide groups with `DropdownMenuSeparator`.
+- Group related items with `DropdownMenuGroup` and divide groups with `DropdownMenuSeparator`. A `DropdownMenuLabel` goes inside the group it names.
 - Put the destructive item last, in its own group.
 - Give an icon-only trigger an `aria-label`.
 - Use `align="end"` when the trigger sits at the right edge.
 - Only show a `DropdownMenuShortcut` when the shortcut is wired up.
-- Use `onSelect` on items. They close the menu after it runs.
+- Use `onClick` on items. The menu closes after the click.

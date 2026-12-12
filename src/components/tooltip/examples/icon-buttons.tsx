@@ -14,10 +14,8 @@ export default function TooltipIconButtons() {
 		<>
 			{actions.map(({ label, icon: Icon }) => (
 				<Tooltip key={label}>
-					<TooltipTrigger asChild>
-						<Button variant="ghost" size="icon" aria-label={label}>
-							<Icon />
-						</Button>
+					<TooltipTrigger render={<Button variant="ghost" size="icon" aria-label={label} />}>
+						<Icon />
 					</TooltipTrigger>
 					<TooltipContent>{label}</TooltipContent>
 				</Tooltip>

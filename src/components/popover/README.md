@@ -13,9 +13,7 @@ import {
 } from "@major/design-system";
 
 <Popover>
-  <PopoverTrigger asChild>
-    <Button variant="outline">Pickup window</Button>
-  </PopoverTrigger>
+  <PopoverTrigger render={<Button variant="outline" />}>Pickup window</PopoverTrigger>
   <PopoverContent align="start">
     <PopoverHeader>
       <PopoverTitle>Pickup window</PopoverTitle>
@@ -48,4 +46,5 @@ A popover with two time fields and a save button.
 
 - Keep it to one task with one primary button.
 - Use `PopoverHeader`, `PopoverTitle` and `PopoverDescription` when the content needs a heading.
+- Render the trigger as your `Button` with `render={<Button variant="outline" />}`.
 - Don't open a popover from another popover.

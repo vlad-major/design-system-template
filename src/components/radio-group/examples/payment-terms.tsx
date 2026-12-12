@@ -1,4 +1,4 @@
-import { Label } from "../../label/label";
+import { Field, FieldLabel, FieldLegend, FieldSet } from "../../field/field";
 import { RadioGroup, RadioGroupItem } from "../radio-group";
 
 const paymentTerms = [
@@ -9,16 +9,16 @@ const paymentTerms = [
 
 export default function RadioGroupPaymentTerms() {
 	return (
-		<div className="flex max-w-sm flex-col gap-3">
-			<Label id="invoice-terms-label">Payment terms</Label>
-			<RadioGroup defaultValue="net-30" aria-labelledby="invoice-terms-label" className="flex flex-wrap gap-4">
+		<FieldSet className="max-w-sm">
+			<FieldLegend variant="label">Payment terms</FieldLegend>
+			<RadioGroup defaultValue="net-30" className="flex flex-wrap gap-4">
 				{paymentTerms.map((term) => (
-					<div key={term.value} className="flex items-center gap-2">
+					<Field key={term.value} orientation="horizontal" className="w-auto">
 						<RadioGroupItem value={term.value} id={`terms-${term.value}`} />
-						<Label htmlFor={`terms-${term.value}`}>{term.label}</Label>
-					</div>
+						<FieldLabel htmlFor={`terms-${term.value}`}>{term.label}</FieldLabel>
+					</Field>
 				))}
 			</RadioGroup>
-		</div>
+		</FieldSet>
 	);
 }

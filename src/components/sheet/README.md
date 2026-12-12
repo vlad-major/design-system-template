@@ -12,9 +12,7 @@ import {
 } from "@major/design-system";
 
 <Sheet>
-  <SheetTrigger asChild>
-    <Button variant="outline">View shipment</Button>
-  </SheetTrigger>
+  <SheetTrigger render={<Button variant="outline" />}>View shipment</SheetTrigger>
   <SheetContent>
     <SheetHeader>
       <SheetTitle>Shipment SHP-20418</SheetTitle>
@@ -45,6 +43,7 @@ A shipment's details in a sheet that opens from a button.
 ## Do and don't
 
 - Always include a `SheetTitle`.
+- `SheetTrigger` and `SheetClose` render as your `Button` through `render={<Button />}`.
 - `SheetHeader` and `SheetFooter` have their own padding. Give the body between them `px-4`.
 - In `SheetFooter`, put the primary action first and a `SheetClose` button after it.
 - Don't open a sheet from another sheet.

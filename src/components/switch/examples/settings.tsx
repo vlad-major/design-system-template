@@ -1,23 +1,23 @@
-import { Label } from "../../label/label";
+import { Field, FieldContent, FieldDescription, FieldGroup, FieldLabel } from "../../field/field";
 import { Switch } from "../switch";
 
 export default function SwitchSettings() {
 	return (
-		<div className="flex max-w-md flex-col gap-5">
-			<div className="flex items-center justify-between gap-4">
-				<div className="flex flex-col gap-1.5">
-					<Label htmlFor="auto-reminders">Automatic payment reminders</Label>
-					<p className="text-sm text-muted-foreground">Email customers 3 days before an invoice is due.</p>
-				</div>
+		<FieldGroup className="max-w-md">
+			<Field orientation="horizontal">
+				<FieldContent>
+					<FieldLabel htmlFor="auto-reminders">Automatic payment reminders</FieldLabel>
+					<FieldDescription>Email customers 3 days before an invoice is due.</FieldDescription>
+				</FieldContent>
 				<Switch id="auto-reminders" defaultChecked />
-			</div>
-			<div className="flex items-center justify-between gap-4">
-				<div className="flex flex-col gap-1.5">
-					<Label htmlFor="weekend-delivery">Weekend delivery</Label>
-					<p className="text-sm text-muted-foreground">Allow carriers to deliver on Saturdays.</p>
-				</div>
+			</Field>
+			<Field orientation="horizontal">
+				<FieldContent>
+					<FieldLabel htmlFor="weekend-delivery">Weekend delivery</FieldLabel>
+					<FieldDescription>Allow carriers to deliver on Saturdays.</FieldDescription>
+				</FieldContent>
 				<Switch id="weekend-delivery" />
-			</div>
-		</div>
+			</Field>
+		</FieldGroup>
 	);
 }

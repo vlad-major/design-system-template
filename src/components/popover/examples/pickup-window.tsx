@@ -2,31 +2,29 @@ import { CalendarClockIcon } from "lucide-react";
 
 import { Button } from "../../button/button";
 import { Input } from "../../input/input";
-import { Label } from "../../label/label";
+import { Field, FieldLabel } from "../../field/field";
 import { Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from "../popover";
 
 export default function PopoverPickupWindow() {
 	return (
 		<Popover>
-			<PopoverTrigger asChild>
-				<Button variant="outline">
-					<CalendarClockIcon /> Pickup window
-				</Button>
+			<PopoverTrigger render={<Button variant="outline" />}>
+				<CalendarClockIcon data-icon="inline-start" /> Pickup window
 			</PopoverTrigger>
-			<PopoverContent align="start" className="flex flex-col gap-4">
+			<PopoverContent align="start">
 				<PopoverHeader>
 					<PopoverTitle>Pickup window</PopoverTitle>
 					<PopoverDescription>The carrier arrives at the dock between these times.</PopoverDescription>
 				</PopoverHeader>
 				<div className="grid grid-cols-2 gap-3">
-					<div className="grid gap-2">
-						<Label htmlFor="pickup-from">From</Label>
+					<Field>
+						<FieldLabel htmlFor="pickup-from">From</FieldLabel>
 						<Input id="pickup-from" type="time" defaultValue="09:00" />
-					</div>
-					<div className="grid gap-2">
-						<Label htmlFor="pickup-to">To</Label>
+					</Field>
+					<Field>
+						<FieldLabel htmlFor="pickup-to">To</FieldLabel>
 						<Input id="pickup-to" type="time" defaultValue="12:00" />
-					</div>
+					</Field>
 				</div>
 				<Button size="sm" className="self-end">
 					Save window

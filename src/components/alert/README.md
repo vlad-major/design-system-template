@@ -25,6 +25,12 @@ A short confirmation needs no description.
 
 <Example src="title-only" layout="column" />
 
+## With an action
+
+`AlertAction` pins one small button to the top right, for the one thing to do about the message.
+
+<Example src="with-action" layout="column" />
+
 ## Do and don't
 
 - Do start with an icon from `lucide-react` as the first child. It gets its own column.

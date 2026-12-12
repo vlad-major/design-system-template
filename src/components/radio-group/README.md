@@ -29,8 +29,8 @@ Short options fit in a row.
 ## Do and don't
 
 - Do set `defaultValue` (or `value`) so one option is chosen from the start, unless the user must make a deliberate choice.
-- Do give each `RadioGroupItem` an `id` and a `Label` with a matching `htmlFor`.
-- Do name the whole group with a `Label` and `aria-labelledby` on `RadioGroup`.
-- Do add a short description under an option when the options differ in cost or effect.
+- Do give each `RadioGroupItem` an `id` and a `FieldLabel` with a matching `htmlFor`, in a horizontal `Field`.
+- Do name the whole group: wrap it in a `FieldSet` with a `FieldLegend`.
+- Do add a short `FieldDescription` under an option when the options differ in cost or effect.
 - Do lay short options out in a row with `className="flex flex-wrap gap-4"`. The group stacks them by default.
 - Don't use a radio group for a single on/off choice. Use Checkbox or Switch.

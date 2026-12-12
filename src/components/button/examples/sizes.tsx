@@ -6,15 +6,15 @@ export default function ButtonSizes() {
 	return (
 		<>
 			<Button size="sm">
-				<Plus />
+				<Plus data-icon="inline-start" />
 				New ticket
 			</Button>
 			<Button>
-				<Plus />
+				<Plus data-icon="inline-start" />
 				New ticket
 			</Button>
 			<Button size="lg">
-				<Plus />
+				<Plus data-icon="inline-start" />
 				New ticket
 			</Button>
 		</>

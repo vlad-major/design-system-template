@@ -1,20 +1,20 @@
-import { Label } from "../../label/label";
+import { Field, FieldContent, FieldDescription, FieldGroup, FieldLabel } from "../../field/field";
 import { Checkbox } from "../checkbox";
 
 export default function CheckboxOptions() {
 	return (
-		<>
-			<div className="flex items-center gap-2">
+		<FieldGroup className="max-w-sm">
+			<Field orientation="horizontal">
 				<Checkbox id="notify-delayed" defaultChecked />
-				<Label htmlFor="notify-delayed">Notify me when a shipment is delayed</Label>
-			</div>
-			<div className="flex items-start gap-2">
+				<FieldLabel htmlFor="notify-delayed">Notify me when a shipment is delayed</FieldLabel>
+			</Field>
+			<Field orientation="horizontal">
 				<Checkbox id="attach-pdf" />
-				<div className="flex flex-col gap-1.5">
-					<Label htmlFor="attach-pdf">Attach PDF copy</Label>
-					<p className="text-sm text-muted-foreground">Customers receive the invoice as a PDF along with the payment link.</p>
-				</div>
-			</div>
-		</>
+				<FieldContent>
+					<FieldLabel htmlFor="attach-pdf">Attach PDF copy</FieldLabel>
+					<FieldDescription>Customers receive the invoice as a PDF along with the payment link.</FieldDescription>
+				</FieldContent>
+			</Field>
+		</FieldGroup>
 	);
 }

@@ -33,7 +33,7 @@ A switch the user can't change right now.
 
 ## Do and don't
 
-- Do pair it with a `Label` through `htmlFor` and `id`. On settings pages, put the label and a short description on the left and the switch on the right.
+- Do pair it with a `FieldLabel` through `htmlFor` and `id`, in a horizontal `Field`. On settings pages, put the label and a `FieldDescription` in `FieldContent` on the left and the switch on the right.
 - Do name the setting in the label, such as "Weekend delivery". The switch itself shows whether it is on.
 - Do save the change right away and show an error if saving fails.
 - Don't use a switch for an option that only applies after the user presses Save.

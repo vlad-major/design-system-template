@@ -33,7 +33,7 @@ export default function CardInvoice() {
 			</CardContent>
 			<CardFooter className="justify-end gap-2">
 				<Button variant="outline" size="sm">
-					<Download />
+					<Download data-icon="inline-start" />
 					PDF
 				</Button>
 				<Button size="sm">Mark as paid</Button>

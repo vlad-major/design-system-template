@@ -8,8 +8,8 @@ export default function BadgeVariants() {
 			<Badge variant="destructive">Overdue</Badge>
 			<Badge variant="outline">Draft</Badge>
 			<Badge variant="ghost">Archived</Badge>
-			<Badge variant="link" asChild>
-				<a href="#component-badge">TCK-8812</a>
+			<Badge variant="link" render={<a href="#component-badge" />}>
+				TCK-8812
 			</Badge>
 		</>
 	);

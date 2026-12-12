@@ -34,8 +34,9 @@ Groups with labels and a separator, and a placeholder while empty.
 
 ## Do and don't
 
-- Do give the trigger an `id` and pair it with a `Label`.
+- Do give the trigger an `id` and pair it with a `FieldLabel`, inside a `Field`.
+- Do pass the options to `Select` as `items` (`{ value, label }`) so the trigger shows the label, not the raw value.
 - Do use `SelectValue placeholder` for an empty value: "Choose an agent".
-- Do group related options with `SelectGroup` and `SelectLabel`, and divide groups with `SelectSeparator`.
+- Do group related options with `SelectGroup` and `SelectLabel`, and divide groups with `SelectSeparator`. A `SelectLabel` goes inside the group it names.
 - Do disable an option with `disabled` when it exists but can't be chosen right now.
 - Don't use Select for actions. Use DropdownMenu for those.

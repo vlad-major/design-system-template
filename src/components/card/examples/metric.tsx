@@ -2,7 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ca
 
 export default function CardMetric() {
 	return (
-		<Card className="w-full max-w-56">
+		<Card size="sm" className="w-full max-w-56">
 			<CardHeader>
 				<CardDescription>Open tickets</CardDescription>
 				<CardTitle className="text-2xl tabular-nums">42</CardTitle>

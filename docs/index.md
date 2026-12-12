@@ -1,10 +1,8 @@
 <!-- Written from the package where the system is edited; don't edit it there. An app that adds a component to its copy of the package adds the component's line here. -->
 
-# Major design system
+# Design system
 
-Major's built-in design system: shadcn components on a neutral palette, set in Geist. Quiet by default, so the data and the actions stand out.
-
-Paths are relative to the package, `packages/design-system/`. Find your task under Start here, then open only the files it names.
+Paths are relative to the package, `packages/design-system/`. The system's name and what it is for are `name` and `description` in `design-system.json`. Find your task under Start here, then open only the files it names.
 
 ## Start here
 
@@ -41,6 +39,7 @@ Each component's README gives its usage rules and places its examples, from `exa
 ### Inputs
 
 - **Checkbox** (`src/components/checkbox/README.md`): Checkbox turns an option on or off as part of a form that the user submits.
+- **Field** (`src/components/field/README.md`): Field lays out one form control with its label, help text and error. FieldSet and FieldGroup stack fields into a form.
 - **Input** (`src/components/input/README.md`): Input is a single-line text field for short values such as names, emails, amounts and reference numbers.
 - **Label** (`src/components/label/README.md`): Label names a form control, so users and screen readers know what the field is for.
 - **RadioGroup** (`src/components/radio-group/README.md`): RadioGroup lets the user choose exactly one option from a short list where all options stay visible.
@@ -50,8 +49,8 @@ Each component's README gives its usage rules and places its examples, from `exa
 
 ### Data display
 
-- **Avatar** (`src/components/avatar/README.md`): A round picture or initials that stand for a person, such as an assignee, customer contact or teammate.
 - **Badge** (`src/components/badge/README.md`): A small label that shows the status, category or ID of the record next to it.
+- **Chart** (`src/components/chart/README.md`): A chart for numbers over time or across categories, such as shipments per month or invoiced revenue. It wraps [Recharts](https://recharts.org) and colors each series from the theme.
 - **Table** (`src/components/table/README.md`): A table for records people compare across columns, such as shipments, invoices or customers.
 
 ### Feedback
@@ -70,6 +69,6 @@ Each component's README gives its usage rules and places its examples, from `exa
 
 ### Layout
 
-- **Card** (`src/components/card/README.md`): A bordered surface that groups one record or one topic, with an optional header, body and footer actions.
+- **Card** (`src/components/card/README.md`): A raised surface that groups one record or one topic, with an optional header, body and footer actions.
 - **Separator** (`src/components/separator/README.md`): A thin line that divides content into groups, across or down.
 - **Tabs** (`src/components/tabs/README.md`): Tabs switch between views of the same subject without leaving the page.

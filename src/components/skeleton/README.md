@@ -35,7 +35,7 @@ An invoice summary card while it loads.
 
 ## Do and don't
 
-- Match the final content: same row height, avatar size and number of text lines.
+- Match the final content: same row height, icon size and number of text lines.
 - Show two or three placeholder rows for a list. A full screen of them reads as noise.
 - Set `aria-busy="true"` on the container that is loading.
 - Make text lines different widths so they read as text.

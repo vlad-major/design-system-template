@@ -19,9 +19,9 @@ A small label that shows the status, category or ID of the record next to it.
 - `destructive`: states that need action (Overdue, Failed, Customs hold).
 - `outline`: quiet metadata, drafts and waiting states.
 - `ghost`: very low emphasis, such as Archived.
-- `link`: a reference to another record. Wrap an `<a>` with `asChild`.
+- `link`: a reference to another record. Render it as a link with `render={<a href="…" />}`.
 
-A lucide icon as the first child helps people scan long lists.
+A lucide icon as the first child, marked `data-icon="inline-start"`, helps people scan long lists.
 
 <Example src="with-icons" />
 

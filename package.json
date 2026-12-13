@@ -4,6 +4,8 @@
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts",
+		"./next": "./src/next.tsx",
+		"./layers.css": "./layers.css",
 		"./styles.css": "./styles.css",
 		"./assets/*": "./assets/*"
 	},

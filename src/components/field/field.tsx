@@ -5,7 +5,7 @@
  */
 import { useMemo } from "react"
 import { cva, type VariantProps } from "class-variance-authority"
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 import { Label } from "../label/label"
 import { Separator } from "../separator/separator"

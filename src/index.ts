@@ -2,6 +2,7 @@
  * @fileoverview The design system's public API: everything an app imports from @major/design-system.
  */
 export * from "./provider";
+export * from "./lib/utils";
 export * from "./components/alert/alert";
 export * from "./components/badge/badge";
 export * from "./components/button/button";

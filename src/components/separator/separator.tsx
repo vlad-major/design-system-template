@@ -4,7 +4,7 @@
  * @fileoverview Separator: a horizontal or vertical rule between content, on Base UI Separator.
  */
 import { Separator as SeparatorPrimitive } from "@base-ui/react/separator"
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 function Separator({
   className,

@@ -30,6 +30,7 @@ const withClientDirective = (source) => (/^\s*["']use client["']/.test(source) ?
 /** @param {string} source a file in src/components/<name>/ */
 const rewriteComponentImports = (source) =>
 	source
+		.replace(/from "cn"/g, 'from "../../lib/utils"')
 		.replace(/from "@\/components\/ui\/([\w-]+)"/g, 'from "../$1/$1"')
 		.replace(/from "@\/(lib|hooks)\/([\w./-]+)"/g, 'from "../../$1/$2"');
 

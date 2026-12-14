@@ -4,7 +4,7 @@
  * @fileoverview Table and its parts: HTML table elements in the system's look, scrolling sideways when too wide.
  */
 import * as React from "react"
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 function Table({ className, ...props }: React.ComponentProps<"table">) {
   return (

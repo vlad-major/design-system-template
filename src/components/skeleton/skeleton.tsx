@@ -3,7 +3,7 @@
 /**
  * @fileoverview Skeleton: a pulsing placeholder shown while content loads.
  */
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
   return (

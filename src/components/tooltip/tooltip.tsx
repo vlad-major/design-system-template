@@ -4,7 +4,7 @@
  * @fileoverview Tooltip and its parts, and the TooltipProvider the DesignSystemProvider wraps apps in, on Base UI Tooltip.
  */
 import { Tooltip as TooltipPrimitive } from "@base-ui/react/tooltip"
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 function TooltipProvider({
   delay = 0,

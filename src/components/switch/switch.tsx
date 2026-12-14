@@ -4,7 +4,7 @@
  * @fileoverview Switch: an on/off toggle in two sizes, on Base UI Switch.
  */
 import { Switch as SwitchPrimitive } from "@base-ui/react/switch"
-import { cn } from "cn"
+import { cn } from "../../lib/utils"
 
 function Switch({
   className,
